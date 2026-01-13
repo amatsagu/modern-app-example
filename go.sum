@@ -1,0 +1,4 @@
+github.com/amatsagu/lumo v1.0.0 h1:hKZhcSYqkqGIwSA5GG/hbRsQk9blckTIPhuF9i+DGVo=
+github.com/amatsagu/lumo v1.0.0/go.mod h1:cl+wHfwpVni+VMfitANzc2C3/9eCgpD2IW5adMJ+gwc=
+github.com/webview/webview_go v0.0.0-20240831120633-6173450d4dd6 h1:VQpB2SpK88C6B5lPHTuSZKb2Qee1QWwiFlC5CKY4AW0=
+github.com/webview/webview_go v0.0.0-20240831120633-6173450d4dd6/go.mod h1:yE65LFCeWf4kyWD5re+h4XNvOHJEXOCOuJZ4v8l5sgk=
