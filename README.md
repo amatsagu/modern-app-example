@@ -4,7 +4,7 @@ This repository shows very simple, barebone usage of WebView combined with local
 
 In modern world - it's often required to write new apps with support for multiple OS in mind. There exists "native" cross-platform libraries but all of them deal with problems like poor documentation, lack of updates (outdtaed, potentially unsafe source code), limited functionality... Being perfectly honest - your only choice is either to write custom renderer or use web technologies to create modern looking, pretty & cross-platform supported GUI apps. Writing custom renderer using OpenGL/Vulcan/WebGPU means a lot of work, much simpler option is leveraging WebView which is easy to use + already available on most systems.
 
-Example apps that uses custom renderer: Blender, UnrealEngine
+Example apps that uses custom renderer: Blender, UnrealEngine <br>
 Example apps that uses WebView, Electron: Spotify, Discord
 
 ### Benchmark vs. common alternatives
